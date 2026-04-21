@@ -1,0 +1,184 @@
+'use client';
+
+import { useState, useEffect } from 'react';
+import Link from 'next/link';
+import { usePathname } from 'next/navigation';
+import { motion, AnimatePresence } from 'framer-motion';
+import { FaBars, FaTimes, FaChevronDown } from 'react-icons/fa';
+import './Navbar.css';
+
+const navLinks = [
+  { href: '/', label: 'Home' },
+  { href: '/about', label: 'About' },
+  {
+    href: '/services',
+    label: 'Services',
+    dropdown: [
+      { href: '/service/web-development', label: 'Web Development' },
+      { href: '/service/mobile-app-development', label: 'Mobile App Development' },
+      { href: '/service/software-development', label: 'Software Development' },
+      { href: '/service/erp-solutions', label: 'ERP Solutions' },
+      { href: '/service/ui-ux-design', label: 'UI/UX Design' },
+      { href: '/service/seo-digital-marketing', label: 'SEO & Digital Marketing' },
+      { href: '/service/graphics-design', label: 'Graphics Design' },
+      { href: '/service/it-consulting-and-strategy', label: 'IT Consulting & Strategy' },
+    ],
+  },
+  { href: '/portfolio', label: 'Portfolio' },
+  { href: '/products', label: 'Products' },
+  { href: '/blog', label: 'Blog' },
+  { href: '/contact', label: 'Contact' },
+];
+
+export default function Navbar() {
+  const [scrolled, setScrolled] = useState(false);
+  const [mobileOpen, setMobileOpen] = useState(false);
+  const [dropdownOpen, setDropdownOpen] = useState(false);
+  const pathname = usePathname();
+
+  useEffect(() => {
+    const handleScroll = () => setScrolled(window.scrollY > 50);
+    window.addEventListener('scroll', handleScroll, { passive: true });
+    return () => window.removeEventListener('scroll', handleScroll);
+  }, []);
+
+  useEffect(() => {
+    setMobileOpen(false);
+    setDropdownOpen(false);
+  }, [pathname]);
+
+  useEffect(() => {
+    document.body.style.overflow = mobileOpen ? 'hidden' : '';
+    return () => { document.body.style.overflow = ''; };
+  }, [mobileOpen]);
+
+  return (
+    <motion.nav
+      className={`navbar-custom ${scrolled ? 'scrolled' : ''}`}
+      initial={{ y: -100 }}
+      animate={{ y: 0 }}
+      transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
+    >
+      <div className="container">
+        <div className="navbar-inner">
+          <Link href="/" className="navbar-brand">
+            <div className="brand-icon">J</div>
+            <span className="brand-text">
+              Jarries IT software company
+            </span>
+          </Link>
+
+          <div className="navbar-links-desktop">
+            {navLinks.map((link) => (
+              <div
+                key={link.href}
+                className={`nav-item-wrapper ${link.dropdown ? 'has-dropdown' : ''}`}
+                onMouseEnter={() => link.dropdown && setDropdownOpen(true)}
+                onMouseLeave={() => link.dropdown && setDropdownOpen(false)}
+              >
+                <Link
+                  href={link.href}
+                  className={`nav-link-custom ${
+                    pathname === link.href ||
+                    (link.href !== '/' && pathname.startsWith(link.href))
+                      ? 'active'
+                      : ''
+                  }`}
+                >
+                  {link.label}
+                  {link.dropdown && <FaChevronDown className="dropdown-arrow" />}
+                </Link>
+
+                {link.dropdown && (
+                  <AnimatePresence>
+                    {dropdownOpen && (
+                      <motion.div
+                        className="dropdown-menu-custom"
+                        initial={{ opacity: 0, y: 10, scale: 0.95 }}
+                        animate={{ opacity: 1, y: 0, scale: 1 }}
+                        exit={{ opacity: 0, y: 10, scale: 0.95 }}
+                        transition={{ duration: 0.2 }}
+                      >
+                        {link.dropdown.map((item) => (
+                          <Link
+                            key={item.href}
+                            href={item.href}
+                            className={`dropdown-item-custom ${
+                              pathname === item.href ? 'active' : ''
+                            }`}
+                          >
+                            {item.label}
+                          </Link>
+                        ))}
+                      </motion.div>
+                    )}
+                  </AnimatePresence>
+                )}
+              </div>
+            ))}
+          </div>
+
+          <div className="navbar-actions">
+            <Link href="/contact" className="btn-primary-custom navbar-cta">
+              Get a Quote
+            </Link>
+            <button
+              className="mobile-toggle"
+              onClick={() => setMobileOpen(!mobileOpen)}
+              aria-label="Toggle mobile menu"
+            >
+              {mobileOpen ? <FaTimes /> : <FaBars />}
+            </button>
+          </div>
+        </div>
+      </div>
+
+      {/* Mobile Menu */}
+      <AnimatePresence>
+        {mobileOpen && (
+          <motion.div
+            className="mobile-menu"
+            initial={{ opacity: 0, x: '100%' }}
+            animate={{ opacity: 1, x: 0 }}
+            exit={{ opacity: 0, x: '100%' }}
+            transition={{ type: 'spring', damping: 25, stiffness: 200 }}
+          >
+            <div className="mobile-menu-inner">
+              {navLinks.map((link, i) => (
+                <motion.div
+                  key={link.href}
+                  initial={{ opacity: 0, x: 20 }}
+                  animate={{ opacity: 1, x: 0 }}
+                  transition={{ delay: i * 0.05 }}
+                >
+                  <Link
+                    href={link.href}
+                    className={`mobile-nav-link ${pathname === link.href ? 'active' : ''}`}
+                  >
+                    {link.label}
+                  </Link>
+                  {link.dropdown && (
+                    <div className="mobile-dropdown">
+                      {link.dropdown.map((item) => (
+                        <Link
+                          key={item.href}
+                          href={item.href}
+                          className="mobile-dropdown-item"
+                        >
+                          {item.label}
+                        </Link>
+                      ))}
+                    </div>
+                  )}
+                </motion.div>
+              ))}
+              <Link href="/contact" className="btn-primary-custom mobile-cta">
+                Get a Quote
+              </Link>
+            </div>
+          </motion.div>
+        )}
+      </AnimatePresence>
+    </motion.nav>
+  );
+}
