@@ -1,0 +1,112 @@
+.pnav {
+  position: sticky;
+  top: 0;
+  z-index: calc(var(--z-navbar) + 5);
+  background: #fff;
+  border-bottom: 1px solid rgba(15, 23, 42, 0.08);
+}
+
+.pnav-inner {
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.pnav-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  min-width: 140px;
+}
+
+.pnav-mark {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--gradient-primary);
+  color: #fff;
+  font-weight: 1000;
+}
+
+.pnav-brandText {
+  font-weight: 1000;
+  color: #0f172a;
+  letter-spacing: 0.2px;
+  white-space: nowrap;
+}
+
+.pnav-links {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex: 1;
+  justify-content: center;
+}
+
+.pnav-link {
+  font-weight: 900;
+  font-size: 0.78rem;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  color: rgba(15, 23, 42, 0.78);
+  text-decoration: none;
+  padding: 10px 8px;
+  border-radius: 10px;
+  transition: background var(--transition-fast), color var(--transition-fast);
+}
+
+.pnav-link:hover,
+.pnav-link.active {
+  color: #0f172a;
+  background: rgba(15, 23, 42, 0.06);
+}
+
+.pnav-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.pnav-actionLink {
+  font-weight: 1000;
+  font-size: 0.72rem;
+  letter-spacing: 0.45px;
+  color: rgba(15, 23, 42, 0.85);
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+.pnav-actionLink:hover {
+  color: #0f172a;
+}
+
+.pnav-iconBtn {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  background: rgba(15, 23, 42, 0.04);
+  color: rgba(15, 23, 42, 0.85);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.pnav-iconBtn:hover {
+  background: rgba(15, 23, 42, 0.08);
+}
+
+@media (max-width: 992px) {
+  .pnav-links {
+    display: none;
+  }
+}
+

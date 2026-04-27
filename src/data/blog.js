@@ -30,7 +30,7 @@ By 2025, we expect AI to be integrated into every stage of the software developm
     date: '2024-03-15',
     readTime: '8 min read',
     category: 'Artificial Intelligence',
-    image: '/images/blog/blog1.jpg',
+    image: '/images/blog/ai.png',
     tags: ['AI', 'Software Development', 'Machine Learning', 'Automation'],
   },
   {
@@ -61,7 +61,7 @@ Consider your team size, expected scale, deployment requirements, and organizati
     date: '2024-02-28',
     readTime: '10 min read',
     category: 'Architecture',
-    image: '/images/blog/blog2.jpg',
+    image: '/images/blog/architecture.png',
     tags: ['Microservices', 'Architecture', 'Monolith', 'Scalability'],
   },
   {
@@ -95,7 +95,7 @@ Next.js 14 includes Turbopack improvements that make development 53% faster and 
     date: '2024-01-20',
     readTime: '12 min read',
     category: 'Web Development',
-    image: '/images/blog/blog3.jpg',
+    image: '/images/blog/web.png',
     tags: ['Next.js', 'React', 'Web Development', 'JavaScript'],
   },
 ];

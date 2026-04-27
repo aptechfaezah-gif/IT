@@ -1,6 +1,7 @@
 import 'bootstrap/dist/css/bootstrap.min.css';
 import './globals.css';
-import Navbar from '@/components/Navbar';
+import '@/components/Navbar.css';
+import ConditionalNavbar from '@/components/ConditionalNavbar';
 import Footer from '@/components/Footer';
 import BackToTop from '@/components/BackToTop';
 import Preloader from '@/components/Preloader';
@@ -56,7 +57,7 @@ export default function RootLayout({ children }) {
       </head>
       <body>
         <Preloader />
-        <Navbar />
+        <ConditionalNavbar />
         <main className="page-wrapper">{children}</main>
         <Footer />
         <BackToTop />

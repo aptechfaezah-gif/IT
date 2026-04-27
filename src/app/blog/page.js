@@ -4,6 +4,7 @@ import CTASection from '@/components/CTASection';
 import ScrollReveal from '@/components/ScrollReveal';
 import PageTransition from '@/components/PageTransition';
 import blogPosts from '@/data/blog';
+import BlogGridClient from './BlogGridClient';
 
 export const metadata = {
   title: 'Blog',
@@ -39,13 +40,7 @@ export default function BlogPage() {
       {/* Blog Grid */}
       <section className="section-padding">
         <div className="container">
-          <div className="row g-4">
-            {blogPosts.map((post, i) => (
-              <div key={post.id} className="col-md-6 col-lg-4">
-                <BlogCard post={post} index={i} />
-              </div>
-            ))}
-          </div>
+          <BlogGridClient posts={blogPosts} />
         </div>
       </section>
 

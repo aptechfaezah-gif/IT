@@ -4,6 +4,9 @@
   background: var(--bg-primary);
   border: 1px solid var(--border-light);
   transition: all var(--transition-spring);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
 }
 
 .portfolio-card:hover {
@@ -94,6 +97,7 @@
 
 .portfolio-card-body {
   padding: 20px 24px;
+  flex: 1 1 auto;
 }
 
 .portfolio-category-badge {

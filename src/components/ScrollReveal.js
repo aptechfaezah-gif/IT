@@ -50,6 +50,7 @@ export default function ScrollReveal({
       variants={selectedVariant}
       transition={{ duration, delay, ease: [0.16, 1, 0.3, 1] }}
       className={className}
+      style={{ height: '100%' }}
     >
       {children}
     </motion.div>

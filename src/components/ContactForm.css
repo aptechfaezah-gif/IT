@@ -60,6 +60,36 @@
   font-size: 1.05rem;
 }
 
+.contactForm-whatsappLine {
+  margin-top: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-weight: 700;
+  color: var(--text-secondary);
+}
+
+.contactForm-whatsappLink {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(var(--primary-rgb), 0.25);
+  background: rgba(var(--primary-rgb), 0.08);
+  color: var(--primary);
+  font-weight: 900;
+  letter-spacing: 0.2px;
+  text-decoration: none;
+  transition: all var(--transition-fast);
+}
+
+.contactForm-whatsappLink:hover {
+  background: rgba(var(--primary-rgb), 0.14);
+  transform: translateY(-1px);
+}
+
 /* Success */
 .form-success {
   text-align: center;

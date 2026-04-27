@@ -1,0 +1,157 @@
+.quoteModal {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-modal);
+  display: grid;
+  place-items: center;
+  padding: 18px;
+}
+
+.quoteModal-backdrop {
+  position: absolute;
+  inset: 0;
+  border: 0;
+  background: rgba(15, 23, 42, 0.45);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.quoteModal-card {
+  position: relative;
+  width: min(620px, 100%);
+  max-height: calc(100vh - 36px);
+  overflow: auto;
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(15, 23, 42, 0.12);
+  border-radius: 18px;
+  box-shadow: 0 30px 80px rgba(15, 23, 42, 0.28);
+  padding: 22px;
+}
+
+.quoteModal-close {
+  position: absolute;
+  right: 14px;
+  top: 14px;
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  border: 1px solid rgba(15, 23, 42, 0.14);
+  background: rgba(255, 255, 255, 0.75);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  color: rgba(15, 23, 42, 0.8);
+}
+
+.quoteModal-close:hover {
+  background: rgba(255, 255, 255, 0.95);
+}
+
+.quoteModal-title {
+  margin: 0;
+  text-align: center;
+  font-size: 1.65rem;
+  font-weight: 900;
+}
+
+.quoteModal-subtitle {
+  margin: 10px auto 18px;
+  max-width: 52ch;
+  text-align: center;
+  color: rgba(15, 23, 42, 0.68);
+  font-size: 0.96rem;
+}
+
+.quoteModal-form {
+  display: grid;
+  gap: 14px;
+}
+
+.quoteModal-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.quoteModal-field {
+  display: grid;
+  gap: 6px;
+}
+
+.quoteModal-input {
+  width: 100%;
+  padding: 14px 14px;
+  border-radius: 10px;
+  border: 1px solid rgba(15, 23, 42, 0.22);
+  background: #fff;
+  outline: none;
+  font-size: 1rem;
+}
+
+.quoteModal-input:focus {
+  border-color: rgba(79, 70, 229, 0.65);
+  box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.12);
+}
+
+.quoteModal-input.error {
+  border-color: rgba(220, 38, 38, 0.65);
+  box-shadow: 0 0 0 4px rgba(220, 38, 38, 0.08);
+}
+
+.quoteModal-textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.quoteModal-error {
+  color: var(--primary);
+  font-size: 0.86rem;
+}
+
+.quoteModal-serverError {
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid rgba(var(--primary-rgb), 0.28);
+  background: rgba(var(--primary-rgb), 0.08);
+  color: rgba(15, 23, 42, 0.92);
+  font-weight: 600;
+}
+
+.quoteModal-submit {
+  margin-top: 4px;
+  width: 100%;
+  padding: 16px 18px;
+  border-radius: 12px;
+  border: 0;
+  background: var(--primary);
+  color: #fff;
+  font-weight: 900;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+
+.quoteModal-submit:hover {
+  background: var(--primary-dark);
+}
+
+.quoteModal-submit:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.quoteModal-success {
+  text-align: center;
+  padding: 14px 0 0;
+}
+
+@media (max-width: 520px) {
+  .quoteModal-card {
+    padding: 16px;
+  }
+
+  .quoteModal-row {
+    grid-template-columns: 1fr;
+  }
+
+}
+

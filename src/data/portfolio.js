@@ -61,7 +61,7 @@ const portfolio = [
     client: 'EduTech Academy',
     description:
       'A comprehensive learning management system with live classes, AI-powered personalized learning paths, and gamification features.',
-    image: '/images/portfolio/project4.jpg',
+    image: '/images/portfolio/e-learning-platform.png',
     technologies: ['Next.js', 'Node.js', 'MongoDB', 'WebRTC', 'AWS'],
     results: [
       '100K+ students',
@@ -79,7 +79,7 @@ const portfolio = [
     client: 'Luxe Fashion Group',
     description:
       'Complete brand identity and digital presence redesign including website, mobile app, and marketing collateral for a premium fashion retailer.',
-    image: '/images/portfolio/project5.jpg',
+    image: '/images/portfolio/brand-identity-redesign.png',
     technologies: ['Figma', 'After Effects', 'React', 'GSAP', 'Three.js'],
     results: [
       '200% engagement increase',
@@ -97,7 +97,7 @@ const portfolio = [
     client: 'PropertyHub',
     description:
       'A full-featured real estate marketplace with virtual tours, AI property valuation, mortgage calculator, and agent management system.',
-    image: '/images/portfolio/project6.jpg',
+    image: '/images/portfolio/real-estate-marketplace.png',
     technologies: ['Next.js', 'Python', 'PostgreSQL', 'Elasticsearch', 'Mapbox'],
     results: [
       '10K+ listings',

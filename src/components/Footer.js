@@ -15,6 +15,7 @@ import './Footer.css';
 const quickLinks = [
   { href: '/', label: 'Home' },
   { href: '/about', label: 'About Us' },
+  { href: '/products', label: 'Products' },
   { href: '/services', label: 'Services' },
   { href: '/portfolio', label: 'Portfolio' },
   { href: '/blog', label: 'Blog' },
@@ -33,11 +34,9 @@ const serviceLinks = [
 ];
 
 const socialLinks = [
-  { href: 'https://www.facebook.com', label: 'Facebook', icon: FaFacebookF },
-  { href: 'https://x.com', label: 'Twitter', icon: FaTwitter },
-  { href: 'https://www.linkedin.com', label: 'LinkedIn', icon: FaLinkedinIn },
-  { href: 'https://www.instagram.com', label: 'Instagram', icon: FaInstagram },
-  { href: 'https://github.com', label: 'GitHub', icon: FaGithub },
+  { href: 'https://www.facebook.com/Jarriesweb/', label: 'Facebook', icon: FaFacebookF },
+  { href: 'https://pk.linkedin.com/company/jarries', label: 'LinkedIn', icon: FaLinkedinIn },
+  { href: 'https://www.instagram.com/jarriesdigitizeyourbrand/', label: 'Instagram', icon: FaInstagram },
 ];
 
 export default function Footer() {
@@ -49,10 +48,11 @@ export default function Footer() {
           <div className="col-lg-4 col-md-6">
             <div className="footer-brand">
               <Link href="/" className="footer-logo">
-                <div className="brand-icon">J</div>
-                <span className="brand-text">
-                  Jarries IT software company
-                </span>
+                <img
+                  className="footer-logo-img"
+                  src="/images/navbar-logo.png"
+                  alt="Jarries Web and IT Solutions Provider"
+                />
               </Link>
               <p className="footer-brand-desc">
                 Jarries IT software company is a leading IT services and software development company.
@@ -115,15 +115,24 @@ export default function Footer() {
             <ul className="footer-contact">
               <li>
                 <FaMapMarkerAlt className="footer-contact-icon" />
-                <span>123 Tech Avenue, Suite 400<br />San Francisco, CA 94105</span>
+                <span>
+                  A91, Anwar-e-Ibrahim Society, Shah Faisal Town, Karachi 75200
+                </span>
               </li>
               <li>
                 <FaPhoneAlt className="footer-contact-icon" />
-                <span>+1 (555) 123-4567</span>
+                <span>+92 21 34492242</span>
               </li>
               <li>
                 <FaEnvelope className="footer-contact-icon" />
-                <span>hello@jarriessoftware.com</span>
+                <a
+                  href="https://mail.google.com/mail/?view=cm&fs=1&to=info%40jarries.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={{ color: 'inherit', textDecoration: 'none' }}
+                >
+                  info@jarries.com
+                </a>
               </li>
             </ul>
           </div>

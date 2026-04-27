@@ -27,6 +27,18 @@ export default function ServiceDetailPage({ params }) {
   const service = services.find((s) => s.slug === params.slug);
   if (!service) notFound();
 
+  const headerImageBySlug = {
+    'web-development': '/images/technologies-we-use.png',
+    'mobile-app-development': '/images/mobile-technologies-we-use.png',
+    'software-development': '/images/software-technologies-we-use.png',
+    'erp-solutions': '/images/erp-technologies-we-use.png',
+    'ui-ux-design': '/images/uiux-technologies-we-use.png',
+    'seo-digital-marketing': '/images/seo-technologies-we-use.png',
+    'graphics-design': '/images/graphics-technologies-we-use.png',
+    'it-consulting-and-strategy': '/images/it-consulting-technologies-we-use.png',
+  };
+  const headerImageSrc = headerImageBySlug[service.slug] || null;
+
   return (
     <PageTransition>
       {/* Hero */}
@@ -74,24 +86,39 @@ export default function ServiceDetailPage({ params }) {
               <ScrollReveal>
                 <div
                   style={{
-                    background: service.color,
+                    background: headerImageSrc ? 'var(--bg-secondary)' : service.color,
                     borderRadius: 'var(--radius-xl)',
                     height: '350px',
                     display: 'flex',
                     alignItems: 'center',
                     justifyContent: 'center',
                     marginBottom: '40px',
+                    border: headerImageSrc ? '1px solid var(--border-light)' : 'none',
+                    overflow: 'hidden',
                   }}
                 >
-                  <span
-                    style={{
-                      fontSize: '5rem',
-                      fontWeight: 900,
-                      color: 'rgba(255,255,255,0.2)',
-                    }}
-                  >
-                    {service.title.charAt(0)}
-                  </span>
+                  {headerImageSrc ? (
+                    <img
+                      src={headerImageSrc}
+                      alt={service.title}
+                      style={{
+                        width: '100%',
+                        height: '100%',
+                        objectFit: 'cover',
+                        display: 'block',
+                      }}
+                    />
+                  ) : (
+                    <span
+                      style={{
+                        fontSize: '5rem',
+                        fontWeight: 900,
+                        color: 'rgba(255,255,255,0.2)',
+                      }}
+                    >
+                      {service.title.charAt(0)}
+                    </span>
+                  )}
                 </div>
 
                 <h2>Overview</h2>

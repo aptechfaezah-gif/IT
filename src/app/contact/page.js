@@ -13,19 +13,19 @@ const contactInfo = [
   {
     icon: <FaMapMarkerAlt />,
     title: 'Our Office',
-    details: ['123 Tech Avenue, Suite 400', 'San Francisco, CA 94105'],
+    details: ['A91, Anwar-e-Ibrahim Society, Shah Faisal Town, Karachi 75200'],
     color: '#4f46e5',
   },
   {
     icon: <FaPhoneAlt />,
     title: 'Phone',
-    details: ['+1 (555) 123-4567', '+1 (555) 987-6543'],
+    details: ['+92 21 34492242'],
     color: '#06b6d4',
   },
   {
     icon: <FaEnvelope />,
     title: 'Email',
-    details: ['hello@jarriessoftware.com', 'support@jarriessoftware.com'],
+    details: ['info@jarries.com'],
     color: '#8b5cf6',
   },
   {
@@ -97,7 +97,18 @@ export default function ContactPage() {
                     <h4 style={{ fontSize: '1.05rem', marginBottom: '8px' }}>{info.title}</h4>
                     {info.details.map((detail, j) => (
                       <p key={j} style={{ margin: '2px 0', fontSize: '0.9rem' }}>
-                        {detail}
+                        {info.title === 'Email' ? (
+                          <a
+                            href={`https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(detail)}`}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            style={{ color: 'inherit', textDecoration: 'none' }}
+                          >
+                            {detail}
+                          </a>
+                        ) : (
+                          detail
+                        )}
                       </p>
                     ))}
                   </div>
@@ -181,21 +192,35 @@ export default function ContactPage() {
 
       {/* Map placeholder */}
       <section>
-        <div
-          style={{
-            height: '400px',
-            background: 'var(--bg-tertiary)',
-            display: 'flex',
-            alignItems: 'center',
-            justifyContent: 'center',
-          }}
-        >
-          <div style={{ textAlign: 'center', color: 'var(--text-tertiary)' }}>
-            <FaMapMarkerAlt style={{ fontSize: '2rem', marginBottom: '12px' }} />
-            <p style={{ margin: 0, fontWeight: 600 }}>Google Maps Integration</p>
-            <p style={{ margin: 0, fontSize: '0.9rem' }}>
-              Embed your Google Maps iframe here
-            </p>
+        <div style={{ height: '420px', background: 'var(--bg-tertiary)', position: 'relative' }}>
+          <iframe
+            title="Office location map"
+            src="https://www.google.com/maps?q=A91%2C%20Anwar-e-Ibrahim%20Society%2C%20Shah%20Faisal%20Town%2C%20Karachi%2075200&z=16&output=embed"
+            width="100%"
+            height="100%"
+            style={{ border: 0, display: 'block' }}
+            loading="lazy"
+            referrerPolicy="no-referrer-when-downgrade"
+            allowFullScreen
+          />
+          <div
+            aria-hidden="true"
+            style={{
+              position: 'absolute',
+              inset: 0,
+              display: 'grid',
+              placeItems: 'center',
+              pointerEvents: 'none',
+            }}
+          >
+            <div
+              style={{
+                transform: 'translateY(-16px)',
+                filter: 'drop-shadow(0 10px 16px rgba(15, 23, 42, 0.35))',
+              }}
+            >
+              <FaMapMarkerAlt style={{ fontSize: '42px', color: '#ef4444' }} />
+            </div>
           </div>
         </div>
       </section>

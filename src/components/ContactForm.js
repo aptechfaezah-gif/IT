@@ -157,11 +157,11 @@ export default function ContactForm() {
               onChange={handleChange}
             >
               <option value="">Select Budget Range</option>
-              <option value="5k-10k">$5,000 - $10,000</option>
-              <option value="10k-25k">$10,000 - $25,000</option>
-              <option value="25k-50k">$25,000 - $50,000</option>
-              <option value="50k-100k">$50,000 - $100,000</option>
-              <option value="100k+">$100,000+</option>
+              <option value="pkr-50k-150k">PKR 50,000 - 150,000</option>
+              <option value="pkr-150k-300k">PKR 150,000 - 300,000</option>
+              <option value="pkr-300k-500k">PKR 300,000 - 500,000</option>
+              <option value="pkr-500k-1m">PKR 500,000 - 1,000,000</option>
+              <option value="pkr-1m+">PKR 1,000,000+</option>
             </select>
           </div>
         </div>
@@ -183,6 +183,19 @@ export default function ContactForm() {
           <button type="submit" className="btn-primary-custom btn-submit">
             <FaPaperPlane /> Send Message
           </button>
+        </div>
+        <div className="col-12">
+          <div className="contactForm-whatsappLine">
+            <span>Would you like to start a project with us?</span>{' '}
+            <a
+              className="contactForm-whatsappLink"
+              href="https://api.whatsapp.com/send?phone=922134492242&text=Hi%20Jarries%20IT%2C%20I%20want%20to%20start%20a%20project."
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              +92 21 34492242
+            </a>
+          </div>
         </div>
       </div>
     </form>
