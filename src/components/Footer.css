@@ -56,11 +56,12 @@
 
 .footer-heading {
   color: #fff;
-  font-size: 1.1rem;
+  font-size: 1.35rem;
   font-weight: 700;
   margin-bottom: 24px;
   position: relative;
   padding-bottom: 12px;
+  font-family: 'Rajdhani', var(--font-heading);
 }
 
 .footer-heading::after {
@@ -156,6 +157,10 @@
 }
 
 @media (max-width: 768px) {
+  .footer-heading {
+    font-size: 1.25rem;
+  }
+
   .footer-bottom-links {
     justify-content: flex-start;
     margin-top: 12px;

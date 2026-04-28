@@ -1,5 +1,5 @@
 const BASE_URL = 'https://jarriessoftware.com';
-const SITE_NAME = 'Jarries IT software company';
+const SITE_NAME = 'Jarries';
 
 export function generateMetadata({
   title,

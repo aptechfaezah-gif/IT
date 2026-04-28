@@ -42,6 +42,8 @@
   font-size: clamp(2rem, 4vw, 3rem);
   color: #fff;
   margin-bottom: 20px;
+  font-family: 'Rajdhani', var(--font-heading);
+  font-weight: 700;
 }
 
 .cta-description {

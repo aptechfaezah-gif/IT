@@ -8,7 +8,7 @@ import { FaCheckCircle, FaBullseye, FaEye, FaHeart } from 'react-icons/fa';
 export const metadata = {
   title: 'About Us',
   description:
-    'Learn about Jarries IT software company — a leading IT services company with 12+ years of experience delivering premium software solutions for businesses worldwide.',
+    'Learn about Jarries — a leading IT services company with 12+ years of experience delivering premium software solutions for businesses worldwide.',
 };
 
 export default function AboutPage() {
@@ -25,12 +25,15 @@ export default function AboutPage() {
         <div className="container">
           <ScrollReveal>
             <span className="badge-custom" style={{ background: 'rgba(79,70,229,0.2)' }}>
-              About Jarries IT software company
+              About Jarries
             </span>
-            <h1 style={{ color: '#fff', marginTop: '16px' }}>Our Story</h1>
+            <h1 className="heading-rajdhani" style={{ color: '#fff', marginTop: '16px' }}>
+              Our Story
+            </h1>
             <p style={{ color: 'rgba(255,255,255,0.7)', maxWidth: '600px', margin: '0 auto', fontSize: '1.1rem' }}>
-              From a small startup to a global technology partner — discover the journey
-              that made us who we are today.
+              We are a dynamic digital solutions provider dedicated to empowering businesses through tailored software,
+              web development, and marketing services. With a focus on innovation and results, we help brands grow,
+              engage, and thrive in a competitive digital world.
             </p>
           </ScrollReveal>
         </div>
@@ -68,11 +71,11 @@ export default function AboutPage() {
             <div className="col-lg-6">
               <ScrollReveal animation="fadeRight">
                 <span className="badge-custom">Who We Are</span>
-                <h2 style={{ marginTop: '16px' }}>
+                <h2 className="heading-rajdhani" style={{ marginTop: '16px' }}>
                   Building the Future, <span className="text-gradient">One Line of Code</span> at a Time
                 </h2>
                 <p style={{ lineHeight: 1.8 }}>
-                  Jarries IT software company was founded in 2012 with a simple mission: to help businesses
+                  Jarries was founded in 2012 with a simple mission: to help businesses
                   leverage technology for growth. What started as a three-person web
                   development shop has evolved into a full-service IT solutions provider
                   with over 50 talented professionals serving clients across 15+ countries.
@@ -153,25 +156,26 @@ export default function AboutPage() {
           <SectionHeading
             badge="What Drives Us"
             title="Mission, Vision & Values"
+            titleClassName="section-title-rajdhani"
           />
           <div className="row g-4">
             {[
               {
                 icon: <FaBullseye />,
                 title: 'Our Mission',
-                desc: 'To empower businesses with innovative technology solutions that drive growth, efficiency, and competitive advantage in an ever-evolving digital landscape.',
+                desc: 'To empower businesses with cutting-edge digital solutions that simplify processes, enhance visibility, and fuel long-term success. We aim to create impactful experiences that connect brands with their audiences.',
                 color: '#4f46e5',
               },
               {
                 icon: <FaEye />,
-                title: 'Our Vision',
-                desc: 'To be the most trusted global technology partner, known for transforming businesses through cutting-edge solutions and unwavering commitment to excellence.',
+                title: 'Who Are We',
+                desc: 'We are a dedicated team of digital experts passionate about helping businesses succeed online. Combining innovation with experience, we specialize in delivering customized digital solutions that drive growth, efficiency, and competitive advantage.',
                 color: '#06b6d4',
               },
               {
                 icon: <FaHeart />,
-                title: 'Our Values',
-                desc: 'Innovation, integrity, collaboration, and client success are at the heart of everything we do. We believe in building lasting partnerships, not just projects.',
+                title: 'What We Do',
+                desc: 'We provide a full range of digital services, including Software Development, Web Development, SEO, Graphics Design, Social Media Marketing, and IT Consulting. Our holistic approach ensures each solution is strategically designed to support your unique business goals.',
                 color: '#ec4899',
               },
             ].map((item, i) => (
@@ -185,6 +189,7 @@ export default function AboutPage() {
                       padding: '40px 30px',
                       textAlign: 'center',
                       height: '100%',
+                      boxShadow: '0 18px 40px rgba(15, 23, 42, 0.12)',
                     }}
                   >
                     <div
@@ -203,7 +208,9 @@ export default function AboutPage() {
                     >
                       {item.icon}
                     </div>
-                    <h3 style={{ fontSize: '1.25rem' }}>{item.title}</h3>
+                    <h3 className="heading-rajdhani about-card-heading" style={{ fontSize: '1.35rem' }}>
+                      {item.title}
+                    </h3>
                     <p style={{ margin: 0, fontSize: '0.95rem' }}>{item.desc}</p>
                   </div>
                 </ScrollReveal>
@@ -219,43 +226,75 @@ export default function AboutPage() {
       {/* Why Choose Us */}
       <section className="section-padding">
         <div className="container">
-          <SectionHeading
-            badge="Why Choose Us"
-            title="Why Choose Us"
-            description="We combine strategy, technology, and execution to deliver meaningful outcomes for every client."
-          />
-          <div className="row g-4 justify-content-center">
-            {[
-              'Customer-Centric Approach',
-              'Innovation-Driven',
-              'Proven Results',
-              'Tailored Solutions',
-              'Experienced Team',
-            ].map((item, i) => (
-              <div key={item} className="col-md-6 col-lg-4">
-                <ScrollReveal animation="fadeUp" delay={i * 0.1}>
-                  <div
-                    style={{
-                      background: 'var(--bg-primary)',
-                      border: '1px solid var(--border-light)',
-                      borderRadius: 'var(--radius-lg)',
-                      padding: '24px 20px',
-                      height: '100%',
-                      display: 'flex',
-                      alignItems: 'center',
-                      gap: '12px',
-                      boxShadow: 'var(--shadow-sm)',
-                    }}
-                  >
-                    <FaCheckCircle style={{ color: 'var(--primary)', fontSize: '1.1rem', flexShrink: 0 }} />
-                    <span style={{ fontWeight: 600, fontSize: '1rem', color: 'var(--text-primary)' }}>
-                      {item}
-                    </span>
-                  </div>
-                </ScrollReveal>
-              </div>
-            ))}
-          </div>
+          <ScrollReveal animation="fadeUp">
+            <SectionHeading
+              badge="Why Choose Us"
+              title="Why Choose Us"
+              titleClassName="section-title-rajdhani"
+              description="With tailored solutions and a customer-first approach, we use Agile Project Management to drive innovation and keep you ahead in the digital landscape.Our commitment to efficiency and quality ensures seamless execution, faster delivery, and continuous improvement for your success."
+            />
+            <div className="row g-4 justify-content-center">
+              {[
+                {
+                  title: 'Customer-Centric Approach',
+                  desc: 'Your success is our priority. We focus on clear communication, timely delivery, and exceptional support to keep you informed and confident at every step.',
+                },
+                {
+                  title: 'Innovation-Driven',
+                  desc: 'We stay ahead of industry trends to provide you with the latest and most effective technologies, helping you maintain a competitive edge.',
+                },
+                {
+                  title: 'Proven Results',
+                  desc: 'Our track record speaks for itself. With a portfolio of successful projects and satisfied clients, we’re committed to achieving measurable results for your business.',
+                },
+                {
+                  title: 'Tailored Solutions',
+                  desc: 'We understand that every business is unique. Our solutions are customized to meet your specific needs, ensuring maximum impact and efficiency.',
+                },
+                {
+                  title: 'Experienced Team',
+                  desc: 'Our team of experts brings years of experience across various digital domains, delivering reliable, high-quality results you can trust.',
+                },
+              ].map((item, i) => (
+                <div key={item.title} className="col-md-6 col-lg-4">
+                  <ScrollReveal animation="fadeUp" delay={i * 0.1}>
+                    <div
+                      className="about-choose-card"
+                      style={{
+                        background: 'var(--bg-primary)',
+                        border: '1px solid var(--border-light)',
+                        borderRadius: 'var(--radius-lg)',
+                        padding: '24px 20px',
+                        height: '100%',
+                      }}
+                    >
+                      <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
+                        <FaCheckCircle style={{ color: 'var(--primary)', fontSize: '1.1rem', flexShrink: 0 }} />
+                        <span
+                          className="heading-rajdhani"
+                          style={{ fontWeight: 700, fontSize: '1.18rem', color: 'var(--text-primary)' }}
+                        >
+                          {item.title}
+                        </span>
+                      </div>
+                      {item.desc && (
+                        <p
+                          style={{
+                            margin: '12px 0 0',
+                            fontSize: '0.95rem',
+                            lineHeight: 1.7,
+                            color: 'var(--text-secondary)',
+                          }}
+                        >
+                          {item.desc}
+                        </p>
+                      )}
+                    </div>
+                  </ScrollReveal>
+                </div>
+              ))}
+            </div>
+          </ScrollReveal>
         </div>
       </section>
 

@@ -9,7 +9,7 @@ import BlogGridClient from './BlogGridClient';
 export const metadata = {
   title: 'Blog',
   description:
-    'Stay updated with the latest insights on web development, software engineering, AI, and digital transformation from the Jarries IT software company team.',
+    'Stay updated with the latest insights on web development, software engineering, AI, and digital transformation from the Jarries team.',
 };
 
 export default function BlogPage() {
@@ -28,7 +28,9 @@ export default function BlogPage() {
             <span className="badge-custom" style={{ background: 'rgba(79,70,229,0.2)' }}>
               Our Blog
             </span>
-            <h1 style={{ color: '#fff', marginTop: '16px' }}>Insights & Articles</h1>
+            <h1 className="heading-rajdhani" style={{ color: '#fff', marginTop: '16px' }}>
+              Insights & Articles
+            </h1>
             <p style={{ color: 'rgba(255,255,255,0.7)', maxWidth: '600px', margin: '0 auto', fontSize: '1.1rem' }}>
               Stay ahead with expert insights on technology, development best
               practices, and industry trends from our team.

@@ -33,7 +33,9 @@ export default function PortfolioPage() {
             <span className="badge-custom" style={{ background: 'rgba(79,70,229,0.2)' }}>
               Our Work
             </span>
-            <h1 style={{ color: '#fff', marginTop: '16px' }}>Portfolio</h1>
+            <h1 className="heading-rajdhani" style={{ color: '#fff', marginTop: '16px' }}>
+              Portfolio
+            </h1>
             <p style={{ color: 'rgba(255,255,255,0.7)', maxWidth: '600px', margin: '0 auto', fontSize: '1.1rem' }}>
               Explore our portfolio of successful projects that have helped businesses
               achieve their technology goals.
@@ -71,7 +73,7 @@ export default function PortfolioPage() {
                     fontWeight: 600,
                     cursor: 'pointer',
                     transition: 'all 0.3s ease',
-                    fontFamily: 'var(--font-primary)',
+                    fontFamily: 'Rajdhani, var(--font-heading)',
                   }}
                 >
                   {cat}
@@ -94,6 +96,7 @@ export default function PortfolioPage() {
               <SectionHeading
                 badge="Results That Matter"
                 title="Delivering Measurable Impact"
+                titleClassName="section-title-rajdhani"
                 description="Every project we undertake is measured by the real business impact it creates for our clients."
               />
               <div className="row g-4">
@@ -108,7 +111,7 @@ export default function PortfolioPage() {
                           padding: '30px',
                         }}
                       >
-                        <h4 style={{ fontSize: '1.1rem', marginBottom: '16px' }}>
+                        <h4 className="heading-rajdhani" style={{ fontSize: '1.2rem', marginBottom: '16px' }}>
                           {project.title}
                         </h4>
                         <div style={{ display: 'flex', flexDirection: 'column', gap: '8px' }}>

@@ -17,7 +17,7 @@ export async function generateMetadata({ params }) {
     title: service.title,
     description: service.shortDesc,
     openGraph: {
-      title: `${service.title} | Jarries IT software company`,
+      title: `${service.title} | Jarries`,
       description: service.shortDesc,
     },
   };
@@ -41,6 +41,7 @@ export default function ServiceDetailPage({ params }) {
 
   return (
     <PageTransition>
+      <div className="service-detail-page">
       {/* Hero */}
       <section
         style={{
@@ -255,6 +256,7 @@ export default function ServiceDetailPage({ params }) {
       </section>
 
       <CTASection />
+      </div>
     </PageTransition>
   );
 }

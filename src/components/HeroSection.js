@@ -34,16 +34,21 @@ export default function HeroSection() {
                 🚀 Trusted by 500+ Companies Worldwide
               </motion.div>
 
-              <h1 className="hero-title">
-                We Build{' '}
-                <span className="hero-highlight">Digital Solutions</span>{' '}
-                That Drive Growth
+              <h1 className="hero-title hero-title-kicker">
+                Streamline Your Business Operations with Cutting-Edge ERP and IT Solutions.
+              </h1>
+
+              <h1 className="hero-title hero-title-main">
+                Your Trusted Partner for Web,{' '}
+                <span className="hero-highlight">Mobile,Cloud and ERP Solutions</span>
               </h1>
 
               <p className="hero-description">
-                Jarries IT software company is a premier IT services and software development company.
-                We help businesses transform their ideas into powerful digital products
-                with cutting-edge technology, innovative design, and scalable architecture.
+                Your trusted ERP and IT solution provider delivering custom software solutions integrated for seamless
+                business process management. As the best Software service provider company we specialize in scalable ERP
+                systems, cloud-based ERP solutions, and AI-driven business intelligence tools to empower your
+                organization. Boost productivity, optimize operations, and make data-driven decisions with Jarries—your
+                partner in digital transformation and sustainable business growth.
               </p>
 
               <div className="hero-actions">

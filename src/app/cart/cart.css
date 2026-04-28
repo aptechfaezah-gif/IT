@@ -103,6 +103,10 @@
   font-weight: 1000;
 }
 
+.cart-heading {
+  font-family: 'Rajdhani', var(--font-heading);
+}
+
 @media (max-width: 991px) {
   .cart-links {
     display: none;

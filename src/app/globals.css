@@ -1,4 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&display=swap');
 @import 'variables.css';
 
 /* ========== RESET & BASE ========== */
@@ -34,6 +35,72 @@ h1, h2, h3, h4, h5, h6 {
   line-height: 1.2;
   color: var(--text-primary);
   margin-bottom: 0.5em;
+}
+
+.about-title-rajdhani {
+  font-family: 'Rajdhani', var(--font-heading);
+  font-weight: 700;
+}
+
+.heading-rajdhani {
+  font-family: 'Rajdhani', var(--font-heading);
+  font-weight: 700;
+}
+
+.about-card-heading {
+  position: relative;
+  display: inline-block;
+  padding-bottom: 10px;
+}
+
+.about-card-heading::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: 52px;
+  height: 3px;
+  background: var(--primary);
+  border-radius: 2px;
+  transform: translateX(-50%);
+}
+
+.about-choose-card {
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.12);
+  transition: transform 700ms linear, box-shadow 220ms ease, border-color 220ms ease;
+  will-change: transform;
+}
+
+.about-choose-card:hover {
+  transform: translateY(-6px) rotate(360deg);
+  box-shadow: 0 24px 60px rgba(15, 23, 42, 0.16);
+  border-color: rgba(79, 70, 229, 0.35);
+}
+
+.service-detail-page h1,
+.service-detail-page h2,
+.service-detail-page h3,
+.service-detail-page h4 {
+  font-family: 'Rajdhani', var(--font-heading);
+  font-weight: 700;
+}
+
+.blog-detail-page h1,
+.blog-detail-page h2,
+.blog-detail-page h3,
+.blog-detail-page h4,
+.blog-detail-page h5 {
+  font-family: 'Rajdhani', var(--font-heading);
+  font-weight: 700;
+}
+
+.contact-page h1,
+.contact-page h2,
+.contact-page h3,
+.contact-page h4,
+.contact-page h5 {
+  font-family: 'Rajdhani', var(--font-heading);
+  font-weight: 700;
 }
 
 h1 { font-size: clamp(2.5rem, 5vw, 4rem); font-weight: 800; }
@@ -280,6 +347,24 @@ img {
   box-shadow: 0 12px 30px rgba(15, 23, 42, 0.12);
 }
 
+.client-logo-pill--image {
+  padding: 26px 46px;
+  gap: 0;
+  background: #fff;
+  box-shadow: none;
+  border: 2px solid var(--primary);
+  min-height: 140px;
+}
+
+.client-logo-img {
+  height: 110px;
+  width: auto;
+  max-width: 360px;
+  object-fit: contain;
+  display: block;
+  filter: none;
+}
+
 .client-logo-mark {
   width: 34px;
   height: 34px;
@@ -339,6 +424,16 @@ img {
     min-height: 48px;
     padding: 8px 14px 8px 10px;
     border-radius: 14px;
+  }
+
+  .client-logo-pill--image {
+    padding: 20px 34px;
+    min-height: 112px;
+  }
+
+  .client-logo-img {
+    height: 92px;
+    max-width: 300px;
   }
 
   .client-logo-mark {

@@ -87,6 +87,7 @@
   font-weight: 700;
   color: var(--text-primary);
   margin-bottom: 10px;
+  font-family: 'Rajdhani', var(--font-heading);
   line-height: 1.4;
   display: -webkit-box;
   -webkit-line-clamp: 2;

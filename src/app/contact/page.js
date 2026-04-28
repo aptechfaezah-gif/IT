@@ -6,7 +6,7 @@ import PageTransition from '@/components/PageTransition';
 export const metadata = {
   title: 'Contact Us',
   description:
-    'Get in touch with Jarries IT software company for a free consultation. We help businesses with web development, mobile apps, software development, and IT consulting.',
+    'Get in touch with Jarries for a free consultation. We help businesses with web development, mobile apps, software development, and IT consulting.',
 };
 
 const contactInfo = [
@@ -31,7 +31,7 @@ const contactInfo = [
   {
     icon: <FaClock />,
     title: 'Working Hours',
-    details: ['Monday - Friday: 9AM - 6PM', 'Saturday: 10AM - 2PM'],
+    details: ['Monday - Friday: 9AM - 10PM', 'Saturday: 9AM - 10PM'],
     color: '#f59e0b',
   },
 ];
@@ -39,6 +39,7 @@ const contactInfo = [
 export default function ContactPage() {
   return (
     <PageTransition>
+      <div className="contact-page">
       {/* Header */}
       <section
         style={{
@@ -54,8 +55,9 @@ export default function ContactPage() {
             </span>
             <h1 style={{ color: '#fff', marginTop: '16px' }}>Contact Us</h1>
             <p style={{ color: 'rgba(255,255,255,0.7)', maxWidth: '600px', margin: '0 auto', fontSize: '1.1rem' }}>
-              Have a project in mind? Let&apos;s discuss how we can help you achieve
-              your technology goals. Get a free consultation today.
+              Ready to elevate your business? Get in touch with us today! Our team is here to answer your questions,
+              discuss your needs, and provide personalized solutions. Reach out via phone, email, or our contact form,
+              and let’s start your journey together!
             </p>
           </ScrollReveal>
         </div>
@@ -224,6 +226,7 @@ export default function ContactPage() {
           </div>
         </div>
       </section>
+      </div>
     </PageTransition>
   );
 }

@@ -7,6 +7,8 @@
 .products-headerTitle {
   color: #fff;
   margin-top: 16px;
+  font-family: 'Rajdhani', var(--font-heading);
+  font-weight: 700;
 }
 
 .products-headerSubtitle {
@@ -34,6 +36,7 @@
   font-weight: 900;
   letter-spacing: 0.6px;
   white-space: nowrap;
+  font-family: 'Rajdhani', var(--font-heading);
 }
 
 .products-featureText {
@@ -994,6 +997,8 @@
 
 .product-name {
   margin: 0;
+  font-family: 'Rajdhani', var(--font-heading);
+  font-weight: 700;
 }
 
 .product-tagline {

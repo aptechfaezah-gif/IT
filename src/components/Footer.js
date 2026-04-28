@@ -55,9 +55,8 @@ export default function Footer() {
                 />
               </Link>
               <p className="footer-brand-desc">
-                Jarries IT software company is a leading IT services and software development company.
-                We help businesses transform their digital presence with innovative
-                technology solutions.
+                Jarries Web and IT solution provider is a leading IT services and software development company. We help
+                businesses transform their digital presence with innovative technology solutions.
               </p>
               <div className="footer-social">
                 {socialLinks.map((item) => {
@@ -143,7 +142,7 @@ export default function Footer() {
           <div className="row align-items-center">
             <div className="col-md-6">
               <p className="footer-copyright">
-                © {new Date().getFullYear()} Jarries IT software company. All rights reserved.
+                © {new Date().getFullYear()} Jarries. All rights reserved.
               </p>
             </div>
             <div className="col-md-6 text-md-end">

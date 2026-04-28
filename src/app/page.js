@@ -13,26 +13,18 @@ import Link from 'next/link';
 import { FaArrowRight, FaCheckCircle } from 'react-icons/fa';
 
 const clientLogos = [
-  'Metco Textile Pvt Limited',
-  'The Real Deal',
-  'Peoples Steel Mills Ltd',
-  'Clips Girls',
-  'Burshane',
-  'ATC American Thread Collection',
-  'Deploy The Automators',
-  'Homeland',
-  'Alfalah Investments',
-  'Nordstrom',
+  { name: 'ATC American Thread Collection', src: '/images/clients/atc.png' },
+  { name: 'Deploy The Automators', src: '/images/clients/deploy.png' },
+  { name: 'Peoples Steel Mills Ltd', src: '/images/clients/peoples-steel.png' },
+  { name: 'Clips Girl', src: '/images/clients/clips-girl.png' },
+  { name: 'Burshane', src: '/images/clients/burshane.png' },
+  { name: 'The Automators Pvt LTD', src: '/images/clients/automators.png' },
+  { name: 'Homeland Enterprises', src: '/images/clients/homeland.png' },
+  { name: 'Alfalah Investments', src: '/images/clients/alfalah.png' },
+  { name: 'Nordstrom', src: '/images/clients/nordstrom.png' },
+  { name: 'Metco Textile (Pvt) Limited', src: '/images/clients/metco.png' },
+  { name: 'The Real Deal', src: '/images/clients/real-deal.png' },
 ];
-
-const getClientMark = (name) =>
-  name
-    .split(' ')
-    .filter(Boolean)
-    .slice(0, 2)
-    .map((part) => part[0])
-    .join('')
-    .toUpperCase();
 
 export default function Home() {
   return (
@@ -45,8 +37,9 @@ export default function Home() {
         <div className="container">
           <SectionHeading
             badge="Our Services"
-            title="Solutions That Power Your Business"
-            description="We offer comprehensive IT services and software development solutions tailored to help businesses thrive in the digital age."
+            title="Services We Offers"
+            titleClassName="section-title-rajdhani"
+            description="Delivering innovative solutions in Custom Software Development, Responsive Web Development,App Development, Result-driven SEO services, Creative Graphics Design, Strategic social media marketing, and expert IT consulting to elevate your business."
           />
           <div className="row g-4">
             {services.map((service, i) => (
@@ -72,6 +65,7 @@ export default function Home() {
             <SectionHeading
               badge="Our Clients"
               title="Our Valueable Clients"
+              titleClassName="section-title-rajdhani"
               description="Our respected partners span diverse industries, trusting us to deliver tailored ERP solutions and IT services that drive results while prioritizing end users satisfaction. From enterprise resource planning to digital transformation, we’re proud to support businesses of all sizes in achieving their goals, improving operational efficiency, and excelling in the competitive digital landscape."
             />
           </div>
@@ -79,9 +73,11 @@ export default function Home() {
         <div className="clients-marquee-wrap">
           <div className="clients-marquee-track">
             {[...clientLogos, ...clientLogos].map((client, index) => (
-              <div key={`${client}-${index}`} className="client-logo-pill">
-                <span className="client-logo-mark">{getClientMark(client)}</span>
-                <span>{client}</span>
+              <div
+                key={`${client.name}-${index}`}
+                className={`client-logo-pill client-logo-pill--image ${client.className || ''}`.trim()}
+              >
+                <img className="client-logo-img" src={client.src} alt={client.name} loading="lazy" />
               </div>
             ))}
           </div>
@@ -126,13 +122,13 @@ export default function Home() {
             </div>
             <div className="col-lg-6">
               <ScrollReveal animation="fadeRight">
-                <span className="badge-custom">About Jarries IT software company</span>
-                <h2 style={{ marginTop: '16px' }}>
+                <span className="badge-custom">About Jarries</span>
+                <h2 className="about-title-rajdhani" style={{ marginTop: '16px' }}>
                   We&apos;re a Team of{' '}
                   <span className="text-gradient">Innovators & Problem Solvers</span>
                 </h2>
                 <p style={{ fontSize: '1.05rem', lineHeight: 1.8 }}>
-                  Founded in 2012, Jarries IT software company has grown from a small startup to a global
+                  Founded in 2012, Jarries has grown from a small startup to a global
                   technology partner for businesses of all sizes. We combine technical
                   excellence with creative thinking to deliver solutions that make a
                   real impact.
@@ -177,6 +173,7 @@ export default function Home() {
           <SectionHeading
             badge="Our Portfolio"
             title="Projects That Speak Results"
+            titleClassName="section-title-rajdhani"
             description="Explore our recent work and see how we've helped businesses across industries achieve their technology goals."
           />
           <div className="row g-4">
@@ -202,6 +199,7 @@ export default function Home() {
           <SectionHeading
             badge="Testimonials"
             title="What Our Clients Say"
+            titleClassName="section-title-rajdhani"
             description="Don't just take our word for it. Here's what our clients have to say about working with us."
           />
           <TestimonialSlider />

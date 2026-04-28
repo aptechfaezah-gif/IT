@@ -15,6 +15,7 @@
   overflow: hidden;
   display: flex;
   flex-direction: column;
+  box-shadow: 0 14px 34px rgba(15, 23, 42, 0.08);
 }
 
 .service-card:hover {
@@ -24,17 +25,53 @@
 }
 
 .service-card-icon {
-  width: 64px;
-  height: 64px;
+  width: 80px;
+  height: 80px;
   background: rgba(var(--primary-rgb), 0.1);
   border-radius: var(--radius-md);
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 1.5rem;
+  font-size: 1.95rem;
   color: var(--card-color);
   margin-bottom: 24px;
   transition: all var(--transition-base);
+}
+
+.service-card-icon-mask {
+  width: 1em;
+  height: 1em;
+  display: block;
+  background: var(--card-color);
+}
+
+.seo-icon-mask {
+  -webkit-mask: url('/images/icons/seo.png') center / contain no-repeat;
+  mask: url('/images/icons/seo.png') center / contain no-repeat;
+}
+
+.webdev-icon-mask {
+  -webkit-mask: url('/images/icons/web-development.png') center / contain no-repeat;
+  mask: url('/images/icons/web-development.png') center / contain no-repeat;
+}
+
+.softwaredev-icon-mask {
+  -webkit-mask: url('/images/icons/software-development.png') center / contain no-repeat;
+  mask: url('/images/icons/software-development.png') center / contain no-repeat;
+}
+
+.itconsulting-icon-mask {
+  -webkit-mask: url('/images/icons/it-consulting.png') center / contain no-repeat;
+  mask: url('/images/icons/it-consulting.png') center / contain no-repeat;
+}
+
+.graphicsdesign-icon-mask {
+  -webkit-mask: url('/images/icons/graphics-design.png') center / contain no-repeat;
+  mask: url('/images/icons/graphics-design.png') center / contain no-repeat;
+}
+
+.service-card:hover .service-card-icon-mask {
+  background: #fff;
 }
 
 .service-card:hover .service-card-icon {
@@ -48,6 +85,7 @@
   font-weight: 700;
   color: var(--text-primary);
   margin-bottom: 12px;
+  font-family: 'Rajdhani', var(--font-heading);
 }
 
 .service-card-desc {

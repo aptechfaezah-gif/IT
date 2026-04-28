@@ -17,7 +17,7 @@ export async function generateMetadata({ params }) {
     title: post.title,
     description: post.excerpt,
     openGraph: {
-      title: `${post.title} | Jarries IT software company Blog`,
+      title: `${post.title} | Jarries Blog`,
       description: post.excerpt,
       type: 'article',
     },
@@ -32,6 +32,7 @@ export default function BlogDetailPage({ params }) {
 
   return (
     <PageTransition>
+      <div className="blog-detail-page">
       {/* Header */}
       <section
         style={{
@@ -259,6 +260,7 @@ export default function BlogDetailPage({ params }) {
           )}
         </div>
       </section>
+      </div>
     </PageTransition>
   );
 }

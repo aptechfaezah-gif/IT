@@ -27,7 +27,9 @@ export default function ServicesPage() {
             <span className="badge-custom" style={{ background: 'rgba(79,70,229,0.2)', borderColor: 'transparent' }}>
               What We Do
             </span>
-            <h1 style={{ color: '#fff', marginTop: '16px' }}>Our Services</h1>
+            <h1 className="heading-rajdhani" style={{ color: '#fff', marginTop: '16px' }}>
+              Our Services
+            </h1>
             <p style={{ color: 'rgba(255,255,255,0.7)', maxWidth: '600px', margin: '0 auto', fontSize: '1.1rem' }}>
               Comprehensive technology solutions designed to help your business
               innovate, grow, and succeed in the digital landscape.
@@ -55,6 +57,7 @@ export default function ServicesPage() {
           <SectionHeading
             badge="Our Process"
             title="How We Deliver Excellence"
+            titleClassName="section-title-rajdhani"
             description="Our proven 4-step methodology ensures every project is delivered on time, on budget, and beyond expectations."
           />
           <div className="row g-4">
@@ -74,6 +77,7 @@ export default function ServicesPage() {
                       borderRadius: 'var(--radius-lg)',
                       border: '1px solid var(--border-light)',
                       height: '100%',
+                      boxShadow: '0 18px 40px rgba(15, 23, 42, 0.12)',
                     }}
                   >
                     <div
@@ -88,7 +92,9 @@ export default function ServicesPage() {
                     >
                       {item.step}
                     </div>
-                    <h4 style={{ fontSize: '1.15rem', marginBottom: '10px' }}>{item.title}</h4>
+                    <h4 className="heading-rajdhani" style={{ fontSize: '1.3rem', marginBottom: '10px' }}>
+                      {item.title}
+                    </h4>
                     <p style={{ fontSize: '0.9rem', margin: 0 }}>{item.desc}</p>
                   </div>
                 </ScrollReveal>

@@ -9,12 +9,13 @@ export default function SectionHeading({
   description,
   center = true,
   light = false,
+  titleClassName = '',
 }) {
   return (
     <ScrollReveal>
       <div className={`section-heading ${center ? 'text-center' : ''} ${light ? 'light' : ''}`}>
         {badge && <span className="badge-custom">{badge}</span>}
-        <h2 className="section-title">{title}</h2>
+        <h2 className={`section-title ${titleClassName}`.trim()}>{title}</h2>
         {description && <p className="section-description">{description}</p>}
       </div>
     </ScrollReveal>

@@ -11,6 +11,12 @@
   margin-bottom: 16px;
 }
 
+.section-title-rajdhani {
+  font-family: 'Rajdhani', var(--font-heading);
+  font-weight: 700;
+  font-size: clamp(2.2rem, 4.4vw, 3.3rem);
+}
+
 .section-heading.light .section-title {
   color: #fff;
 }
